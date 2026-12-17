@@ -1,0 +1,13 @@
+# .workbuddy/
+.workbuddy/
+
+# WorkBuddy intermediate outputs (never upload)
+output/
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editors
+*.swp
