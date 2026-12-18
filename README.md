@@ -7,6 +7,8 @@ I learn by doing — solving challenges, breaking things in legal lab environmen
 I understood right or wrong along the way. Every writeup here is written by me, at the level I was at
 when I solved it, including the mistakes.
 
+All content here is my own original work. No license is granted — see [License](#license).
+
 > **Disclaimer**: All activities documented here are performed in legal, intentionally-vulnerable
 > training environments (such as [ctf.show](https://ctf.show)). Nothing in this repository should ever
 > be used against systems you do not own or are not authorized to test. For learning purposes only.
@@ -65,5 +67,14 @@ outside this repo (in `../publish/`) and are never committed here.
 
 ## About
 
-Inspired by collections like [Awesome-Cybersecurity-Handbooks](https://github.com/0xsyr0/Awesome-Cybersecurity-Handbooks) —
-but mine is not an "awesome" list. It is a growth log: raw, beginner-level, and honest.
+Inspired by the structure and ideas of collections like
+[Awesome-Cybersecurity-Handbooks](https://github.com/0xsyr0/Awesome-Cybersecurity-Handbooks) —
+but nothing was copied: no code, no text, no images. All writeups, notes and screenshots here are
+my own, created in legal lab environments. Mine is a growth log, not an "awesome" list: raw,
+beginner-level, and honest.
+
+## License
+
+All rights reserved for now. The license will be decided as the project evolves.
+Feedback, issues and discussions are welcome.
+For permission to use, please open an issue or contact me.
