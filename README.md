@@ -20,14 +20,34 @@ when I solved it, including the mistakes.
 
 ## Repository Structure
 
+Folders are pre-created by category so a writeup always has a home, no matter how irregularly
+I study each topic. One file per challenge/lab, screenshots in the sibling `images/` folder.
+
 ```text
 .
-├── README.md                       # You are here — index and progress
-├── writeups/                       # CTF challenge writeups, one file per challenge
-│   └── ctfshow/
-│       └── web/                     # ctf.show "Web Application Security" course series
-└── notes/                          # (planned) knowledge notes by topic: encodings, tools, concepts
+├── README.md                              # You are here — index and progress
+├── writeups/                              # Challenge writeups, one file per challenge
+│   ├── ctfshow/                           # ctf.show platform
+│   │   ├── web/                           #   Web course (active)
+│   │   ├── misc/
+│   │   ├── crypto/
+│   │   ├── pwn/
+│   │   └── reverse/
+│   ├── hackmyvm/
+│   │   └── linux/                         #   HackMyVM Linux machines
+│   └── portswigger/
+│       └── web-security-academy/          #   PortSwigger Web Security Academy labs
+└── notes/                                 # Knowledge notes by topic (not tied to a challenge)
+    ├── web/                               #   HTTP, cookies, injections, encodings
+    ├── crypto/
+    ├── network/
+    ├── tools/                             #   Burp Suite, dirsearch, sqlmap, Nmap...
+    └── general/
 ```
+
+Naming convention: `writeups/<platform>/<category>/NNN-slug.md` with images in
+`writeups/<platform>/<category>/images/NN-name.png`. Chinese variants for WeChat/CSDN live
+outside this repo (in `../publish/`) and are never committed here.
 
 ## Progress Log
 
