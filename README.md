@@ -56,10 +56,11 @@ outside this repo (in `../publish/`) and are never committed here.
 | # | Date | Platform | Category | Challenge | Writeup |
 |---|------|----------|----------|-----------|---------|
 | 001 | 2026-12-17 | ctf.show | Web / Chapter 1 | Base64 Hidden Password | [writeup](writeups/ctfshow/web/001-base64-hidden-password.md) |
+| 002 | 2026-12-20 | ctf.show | Web / Chapter 1 | HTTP Header Injection (User-Agent) | [writeup](writeups/ctfshow/web/002-http-header-injection.md) |
 
 ## Roadmap
 
-- [ ] ctf.show Web course — Chapter 1 (5 challenges)
+- [ ] ctf.show Web course — Chapter 1 (5 challenges; 2 done: #001, #002)
 - [ ] ctf.show Web course — Chapters 2 & 3
 - [ ] Topic notes: Base64 / encodings, HTTP basics, DevTools usage
 - [ ] Tool notes: Burp Suite, dirsearch, sqlmap basics
