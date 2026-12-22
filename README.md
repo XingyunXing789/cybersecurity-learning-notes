@@ -59,10 +59,13 @@ outside this repo and are never committed here.
 | 002 | 2026-12-20 | ctf.show | Web / Chapter 1 | HTTP Header Injection (User-Agent) | [writeup](writeups/ctfshow/web/002-http-header-injection.md) |
 | 003 | 2026-12-22 | ctf.show | Web / Chapter 1 | Base64 Multi-Layer Nested Decoding (Brute-Force Padding) | [writeup](writeups/ctfshow/web/003-base64-multi-layer-brute-force.md) |
 | 004 | 2026-12-22 | ctf.show | Web / Chapter 1 | HTTPS MitM — TLS Decryption with a Key Log | [writeup](writeups/ctfshow/web/004-https-mitm-sslkey-log.md) |
+| 005 | 2026-12-23 | ctf.show | Web / Chapter 1 | Cookie Forgery (Unsigned Role Cookie) | [writeup](writeups/ctfshow/web/005-cookie-forgery.md) |
+| 006 | 2026-12-23 | ctf.show | Web / Chapter 2 | One-Line Shell Mutation (Parameterless RCE) | [writeup](writeups/ctfshow/web/006-parameterless-rce.md) |
 
 ## Roadmap
 
-- [ ] ctf.show Web course — Chapter 1 (5 challenges; 4 done: #001, #002, #003, #004)
+- [x] ctf.show Web course — Chapter 1 (5 challenges; 5 done: #001–#005)
+- [ ] ctf.show Web course — Chapters 2 & 3 (Chapter 2: 1 done — #006)
 - [ ] ctf.show Web course — Chapters 2 & 3
 - [ ] Topic notes: Base64 / encodings, HTTP basics, DevTools usage
 - [ ] Tool notes: Burp Suite, dirsearch, sqlmap basics
