@@ -58,10 +58,11 @@ outside this repo and are never committed here.
 | 001 | 2026-12-17 | ctf.show | Web / Chapter 1 | Base64 Hidden Password | [writeup](writeups/ctfshow/web/001-base64-hidden-password.md) |
 | 002 | 2026-12-20 | ctf.show | Web / Chapter 1 | HTTP Header Injection (User-Agent) | [writeup](writeups/ctfshow/web/002-http-header-injection.md) |
 | 003 | 2026-12-22 | ctf.show | Web / Chapter 1 | Base64 Multi-Layer Nested Decoding (Brute-Force Padding) | [writeup](writeups/ctfshow/web/003-base64-multi-layer-brute-force.md) |
+| 004 | 2026-12-22 | ctf.show | Web / Chapter 1 | HTTPS MitM — TLS Decryption with a Key Log | [writeup](writeups/ctfshow/web/004-https-mitm-sslkey-log.md) |
 
 ## Roadmap
 
-- [ ] ctf.show Web course — Chapter 1 (5 challenges; 3 done: #001, #002, #003)
+- [ ] ctf.show Web course — Chapter 1 (5 challenges; 4 done: #001, #002, #003, #004)
 - [ ] ctf.show Web course — Chapters 2 & 3
 - [ ] Topic notes: Base64 / encodings, HTTP basics, DevTools usage
 - [ ] Tool notes: Burp Suite, dirsearch, sqlmap basics
